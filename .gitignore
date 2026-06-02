@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.superpowers/
+# personal data — never committed:
+projects.json
+config.toml
+.venv/
